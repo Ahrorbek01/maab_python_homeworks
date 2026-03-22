@@ -1,7 +1,4 @@
-# ============================================
 # NUMBER DATA TYPE SOLUTIONS
-# ============================================
-
 # 1. Round float to 2 decimal places
 print("\n1. Round float to 2 decimal places")
 num_float = float(input("Enter a float number: "))
@@ -45,10 +42,7 @@ print("\n7. Check if number is even")
 num_even = int(input("Enter a number: "))
 print(f"Is even: {num_even % 2 == 0}")
 
-# ============================================
 # STRING SOLUTIONS
-# ============================================
-
 print("\n" + "=" * 50)
 print("STRING SOLUTIONS")
 print("=" * 50)
@@ -171,10 +165,7 @@ end_word = input("Enter word to check at end: ")
 print(f"Starts with '{start_word}': {text_check.startswith(start_word)}")
 print(f"Ends with '{end_word}': {text_check.endswith(end_word)}")
 
-# ============================================
 # BOOLEAN DATA TYPE SOLUTIONS
-# ============================================
-
 print("\n" + "=" * 50)
 print("BOOLEAN DATA TYPE SOLUTIONS")
 print("=" * 50)
